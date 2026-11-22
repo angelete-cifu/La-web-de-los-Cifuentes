@@ -33,10 +33,13 @@ document.addEventListener("DOMContentLoaded", function() {
             <button class="boton" style="color:rgb(255, 188, 19)">Registrar Partido</button>
         </a>
         <a href="${rutaBase}paginas/diccionario.html">
-            <button class="boton">Diccionario C.I.F.U.</button>
+            <button class="boton">Diccionario</button>
         </a>
         <a href="${rutaBase}paginas/carpeta-ciudadana">
             <button class="boton">Carpeta ciudadana</button>
+        </a>
+        <a href="${rutaBase}paginas/huertex35.html">
+            <button class="boton">Economía</button>
         </a>
         <a href="${rutaBase}paginas/appmovil.html">
             <button id="boton-app" class="boton">APP móvil</button>
