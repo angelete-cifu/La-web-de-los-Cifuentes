@@ -32,6 +32,9 @@ document.addEventListener("DOMContentLoaded", function() {
         <a href="${rutaBase}paginas/partido.html">
             <button class="boton" style="color:rgb(255, 188, 19)">Registrar Partido</button>
         </a>
+        <a href="${rutaBase}paginas/boo.html">
+            <button id="boton" class="boton">Página del BOOO</button>
+        </a>
         <a href="${rutaBase}paginas/diccionario.html">
             <button class="boton">Diccionario</button>
         </a>

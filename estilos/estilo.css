@@ -52,7 +52,8 @@ h1
 .foto2
 {
     height:250px;
-    border: solid 5px #26426d;
+    border: solid 5px;
+    border-color: #26426d;
     border-radius: 29px;
     margin: 0 auto;
     display: block;
