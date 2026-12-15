@@ -30,7 +30,7 @@ document.addEventListener("DOMContentLoaded", function() {
             <button class="boton" style="color:rgb(255, 0, 0)">⦿ Himno 24/7</button>
         </a>
         <a href="${rutaBase}paginas/partido.html">
-            <button class="boton" style="color:rgb(255, 188, 19)">Registrar Partido</button>
+            <button class="boton" style="color:rgb(0, 233, 31)">🗳️Elecciones 25D</button>
         </a>
         <a href="${rutaBase}paginas/boo.html">
             <button id="boton" class="boton">Página del BOOO</button>

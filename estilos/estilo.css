@@ -394,6 +394,10 @@ input[type="submit"]
     background-color: rgb(255, 228, 254);
 }
 
+.propaganda
+{
+    display: none !important;
+}
 
 /* CHATGPT: Ajustes responsive generales. Solo se activan en pantallas de hasta 768 px; los estilos de escritorio originales se mantienen. */
 @media screen and (max-width: 768px) {
@@ -735,5 +739,13 @@ input[type="submit"]
     #boton-app
     {
     display: inline;
+    }
+    .propaganda
+    {
+        display: block !important;
+    }
+    #dospan
+    {
+        display: none !important;
     }
 }

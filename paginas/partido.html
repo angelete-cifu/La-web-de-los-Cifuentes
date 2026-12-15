@@ -6,7 +6,6 @@
     <title>Los Cifuentes</title>
       <link rel="stylesheet" href="../estilos/estilo.css">
       <link rel="icon" type="image/png" href="../favicon.png">
-      <script src="../scripts/proteger.js"></script>
           <script src="../scripts/botonera.js"></script>
               <script src="../scripts/sesiones.js"></script>
               <meta charset="UTF-8">
@@ -14,9 +13,48 @@
 <body>
 
     <p class="deco">H X R F H A D N U M I I O J P</p>
+    <h2 class="cabecera">Elecciones 25D</h2>
+    <p class="eslogan">Estos son las candidaturas para las elecciones del 25 de diciembre, pulsa sobre una para ver su programa</p>
     <br>
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLScAuqtbDZ00Iu7UOQ6pxHXb1zKFxYjAqIkVX5-Sb6NrgSLNIg/viewform?embedded=true" width="100%" height="2000" frameborder="0" marginheight="0" marginwidth="0" class="formulario" style="margin-bottom: 100px;">Cargando…</iframe>
+    <section id="partidos">
+        <a href="../recursos/elecciones/candidaturas/HDP.html">
+            <img class="foto2" src="../recursos/elecciones/LogotipoHDP.png" alt="HDP">
+        </a>
+        <a href="../recursos/elecciones/candidaturas/CSYC.html">
+            <img class="foto2" src="../recursos/elecciones/LogotipoCSYC.png" alt="CSYC">
+        </a>
+    </section>
+
 <script src="../scripts/excelentisimoadmin.js"></script>
+
+<style>
+    #partidos {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+        margin-top: 20px;
+    }
+
+
+    .foto2:hover
+    {
+        transform: scale(1.1);
+        transition: transform 0.3s ease;
+        border-color: #3c85f1;
+    }
+    @media screen and (max-width: 768px) {
+        #partidos {
+            flex-direction: column;
+        }
+        .foto2
+        {
+            width: 80%;
+            border: solid 5px #26426d;
+        }
+    }
+</style>
+
 </body>
 
 </html>
