@@ -32,6 +32,9 @@ document.addEventListener("DOMContentLoaded", function() {
         <a href="${rutaBase}paginas/partido.html">
             <button class="boton" style="color:rgb(0, 233, 31)">🗳️Elecciones 25D</button>
         </a>
+        <a href="${rutaBase}recursos/wrapped2026.html">
+            <button class="boton" style="color:rgb(211, 0, 214)">🕛Resumen 2026</button>
+        </a>
         <a href="${rutaBase}paginas/boo.html">
             <button id="boton" class="boton">Página del BOOO</button>
         </a>
